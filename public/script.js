@@ -1,4 +1,5 @@
 const tracks = [
+  {id:26, title:"Дьявол и пройдоха", file:"music/track23.mp3", cover:"music/cover23.png"},
   {id:25, title:"Ворон", file:"music/track22.mp3", cover:"music/cover22.png"},
   {id:24, title:"Не в этом смысл", file:"music/track21.mp3", cover:"music/cover21.png"},
   {id:23, title:"Колыбельная", file:"music/track20.mp3", cover:"music/cover20.png"},
